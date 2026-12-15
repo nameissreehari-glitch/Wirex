@@ -1,0 +1,12 @@
+.status-error {
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 5px 8px;
+  color: #ff9da5;
+  background: #402b34;
+  font-size: 9px;
+}
+
+.brand-mark {
+  font-family: Inter, "Segoe UI", sans-serif;
+}
