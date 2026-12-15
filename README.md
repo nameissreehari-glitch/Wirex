@@ -4,6 +4,11 @@ A local-first educational prototype for learning how synthetic WiFi Channel Stat
 
 ## Project structure
 
+
+changes made by aromal
+
+
+
 ```text
 backend/
   app/                 FastAPI routes, auth, settings, SQLite, simulation
