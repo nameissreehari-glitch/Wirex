@@ -1,5 +1,5 @@
 # RuView Educational WiFi Sensing Lab
-
+project sub branch
 A local-first educational prototype for learning how synthetic WiFi Channel State Information (CSI)-like amplitude windows can be filtered and classified. The simulation pipeline is functional; it must not be interpreted as a validated sensing product.
 
 ## Project structure
